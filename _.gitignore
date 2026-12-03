@@ -1,0 +1,9 @@
+# Ficheiros gerados pela compilação
+*.o
+*.hi
+*.dyn_o
+*.dyn_hi
+Main
+dist/
+dist-newstyle/
+.stack-work/
